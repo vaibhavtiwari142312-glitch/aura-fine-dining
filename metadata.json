@@ -1,0 +1,6 @@
+{
+  "name": "AURA Fine Dining",
+  "description": "A luxury single-page website for a fine-dining restaurant featuring scroll-driven animations and an elegant aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
